@@ -1,0 +1,13 @@
+# API
+Все объекты возвращаются в JSON формате 
+https://docs.python.org/3/library/json.html  
+`join :: String -> Response`  
+`getField :: [Player]`  
+`moveUnit :: Action -> Response`
+`attack :: Action -> Response` 
+
+`Action = {“id”:string, “position”:Point}`  
+`Response = {“result”:Bool, “cause”:string}`  
+`Player = {“name”:String, “Base”:{“health”:Integer, “position”:Point}, [Unit]}`  
+`Unit = {“id”:string, “position”:Point, “health”:Integer}`  
+`Point = {“x”:Integer, “y”:Integer}`  
