@@ -5,7 +5,7 @@
 
 **`listener`** - класс, лежащий в модуле в пакете `listeners` и перечисленный в __all__ в __init__.py, к которому применён декоратор `listener(name)`, лежащий в listeners.main, имеющий метод `main(self)`, конструктор от 2 аргументов - `__init__(self, EventQueue, pipe)`. 
 
-Общение с процессом **`logic.main** происходит следующим образом:
+Общение с процессом **`logic.main`** происходит следующим образом:
 Процесс кидает в EventQueue tuple из 3-х объектов : (method, args, listener) где
 * method - имя метода
 * args - аргументы
