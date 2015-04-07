@@ -8,6 +8,6 @@ https://docs.python.org/3/library/json.html
 
 `Action = {“owner”:string, “id”:string, “position”:Point}`  
 `Response = {“result”:Bool, “cause”:string}`  
-`Player = {“name”:String, “Base”:{“health”:Integer, “position”:Point}, [Unit]}`  
+`Player = {“name”:String, “base”:{“health”:Integer, “position”:Point}, “units”:[Unit]}`  
 `Unit = {“id”:string, “position”:Point, “health”:Integer}`  
 `Point = {“x”:Integer, “y”:Integer}`  
