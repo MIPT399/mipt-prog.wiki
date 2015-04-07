@@ -3,8 +3,9 @@
 https://docs.python.org/3/library/json.html  
 `join :: String -> Response`  
 `getField :: [Player]`  
-`moveUnit :: Action -> Response`
-`attack :: Action -> Response` 
+`moveUnit :: Action -> Response`  
+`attack :: Action -> Response`  
+
 `Action = {“owner“:string, “id”:string, “position”:Point}`  
 `Response = {“result”:Bool, “cause”:string}`  
 `Player = {“name”:String, “Base”:{“health”:Integer, “position”:Point}, [Unit]}`  
