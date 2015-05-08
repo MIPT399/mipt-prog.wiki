@@ -11,3 +11,7 @@ https://docs.python.org/3/library/json.html
 `Player = {“name”:String, “base”:{“health”:Integer, “position”:Point}, “units”:[Unit]}`  
 `Unit = {“id”:string, “position”:Point, “health”:Integer}`  
 `Point = {“x”:Integer, “y”:Integer}`  
+
+Протокол общения с сервером следующий:
+поверх tcp на сервер передаётся две строки с именем метода и аргументом для него и возвращается ответ, завершающийся переводом строки.
+Если аргумента нет, то строка - пустая.
