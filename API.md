@@ -5,6 +5,7 @@ https://docs.python.org/3/library/json.html
 `getField :: [Player]`  
 `moveUnit :: Action -> Response`  
 `attack :: Action -> Response`  
+`wait :: Response`
 
 `Action = {“owner”:string, “id”:string, “position”:Point}`  
 `Response = {“result”:Bool, “cause”:string}`  
